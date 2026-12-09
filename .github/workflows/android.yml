@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o CamGlass26-Android-Project.zip -d project
+          unzip -o SmoothCamGlass-Android-Project.zip -d project
 
       - name: Build APK
         working-directory: project
